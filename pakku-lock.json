@@ -75,7 +75,9 @@
         {
             "pakku_id": "C9O2Jhli6POarOZE",
             "pakku_links": [
-                "NNFYYpjjrpBrLxVl"
+                "NNFYYpjjrpBrLxVl",
+                "Nn1V391c9f9IGlIJ",
+                "vES5hVOgbK8cO8Ez"
             ],
             "type": "MOD",
             "side": "CLIENT",
@@ -204,7 +206,7 @@
             ]
         },
         {
-            "pakku_id": "NNFYYpjjrpBrLxVl",
+            "pakku_id": "vES5hVOgbK8cO8Ez",
             "type": "MOD",
             "side": "CLIENT",
             "slug": {
@@ -222,45 +224,45 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "sodium-fabric-0.9.4-beta.2-mc26.3.jar",
+                    "file_name": "sodium-fabric-0.9.2+mc26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
                     "loaders": [
                         "fabric"
                     ],
-                    "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9799/920/sodium-fabric-0.9.4-beta.2-mc26.3.jar",
-                    "id": "9799920",
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8888/37/sodium-fabric-0.9.2+mc26.3.jar",
+                    "id": "8888037",
                     "parent_id": "394468",
                     "hashes": {
-                        "sha1": "636ecaf750d88e4eec47ce59ec36ab2d4851ac81",
-                        "md5": "d3d76f10566d768b754ce2f7dd76fb91"
+                        "sha1": "9acfe851e36f4fb27d7c5baa224e8bd4e0334283",
+                        "md5": "cdb88a33f405f700021f24274e2ab852"
                     },
                     "required_dependencies": [],
-                    "size": 1917754,
-                    "date_published": "2026-11-24T21:29:10.727Z"
+                    "size": 1908068,
+                    "date_published": "2026-09-15T17:51:18.753Z"
                 },
                 {
                     "type": "modrinth",
-                    "file_name": "sodium-fabric-0.9.4-beta.2+mc26.3.jar",
+                    "file_name": "sodium-fabric-0.9.2+mc26.3.jar",
                     "mc_versions": [
                         "26.3"
                     ],
                     "loaders": [
                         "fabric"
                     ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/B2hHu7Uv/sodium-fabric-0.9.4-beta.2+mc26.3.jar",
-                    "id": "B2hHu7Uv",
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/bAZQdGpg/sodium-fabric-0.9.2+mc26.3.jar",
+                    "id": "bAZQdGpg",
                     "parent_id": "AANobbMI",
                     "hashes": {
-                        "sha512": "cddda6106e8bffe38497b8da399d21f5d698e339a4485bc80147ccd94db74eb711106ee82e2483947d3343c835597f20d58088433fffc98acc15ce6b6beb3ad7",
-                        "sha1": "636ecaf750d88e4eec47ce59ec36ab2d4851ac81"
+                        "sha512": "f3f260f204b8ce5e8777c2c73f537956755ec61f3817b0b78b5e5568e8aa40f14891f146475075109747665c7c88a45ca0ca9a8df3c68d79c58ecdaa8d8c4b93",
+                        "sha1": "9acfe851e36f4fb27d7c5baa224e8bd4e0334283"
                     },
                     "required_dependencies": [],
-                    "size": 1917754,
-                    "date_published": "2026-11-24T21:29:14.594070Z"
+                    "size": 1908068,
+                    "date_published": "2026-09-15T15:57:23.369305Z"
                 }
             ]
         }
