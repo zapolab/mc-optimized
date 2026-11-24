@@ -1,0 +1,39 @@
+{
+    "minecraft": {
+        "version": "26.3",
+        "modLoaders": [
+            {
+                "id": "fabric-0.20.1",
+                "primary": true
+            }
+        ]
+    },
+    "manifestType": "minecraftModpack",
+    "manifestVersion": 1,
+    "name": "mc-optimized",
+    "version": "0.0.1",
+    "author": "",
+    "files": [
+        {
+            "projectID": 459857,
+            "fileID": 7806040,
+            "required": true
+        },
+        {
+            "projectID": 455508,
+            "fileID": 9015108,
+            "required": true
+        },
+        {
+            "projectID": 360438,
+            "fileID": 9702957,
+            "required": true
+        },
+        {
+            "projectID": 394468,
+            "fileID": 8888037,
+            "required": true
+        }
+    ],
+    "overrides": "overrides"
+}
