@@ -1,0 +1,14 @@
+{
+  "name": "pakku",
+  "image": "mcr.microsoft.com/devcontainers/java:21",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "redhat.vscode-yaml"
+      ]
+    }
+  },
+  "postCreateCommand": "curl -fsSL https://github.com/juraj-hrivnak/Pakku/releases/latest/download/pakku.jar -o pakku.jar && chmod +x pakku.jar",
+  "remoteUser": "root",
+  "updateRemoteUserUID": false
+}
