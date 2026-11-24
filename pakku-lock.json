@@ -6,5 +6,264 @@
     "loaders": {
         "fabric": "0.20.1"
     },
+    "projects": [
+        {
+            "pakku_id": "zBUXd1VBxl8U8RCz",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "ferritecore-fabric",
+                "modrinth": "ferrite-core"
+            },
+            "name": {
+                "curseforge": "FerriteCore (Fabric)",
+                "modrinth": "FerriteCore"
+            },
+            "id": {
+                "curseforge": "459857",
+                "modrinth": "uXXizFIs"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "ferritecore-9.0.0-fabric.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7806/40/ferritecore-9.0.0-fabric.jar",
+                    "id": "7806040",
+                    "parent_id": "459857",
+                    "hashes": {
+                        "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc",
+                        "md5": "9d96f643cfd220b75f47c94ea56ebc2a"
+                    },
+                    "required_dependencies": [],
+                    "size": 72677,
+                    "date_published": "2026-03-24T18:31:49.493Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "ferritecore-9.0.0-fabric.jar",
+                    "mc_versions": [
+                        "26.1",
+                        "26.1.1",
+                        "26.1.2",
+                        "26.2",
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+                    "id": "d5ddUdiB",
+                    "parent_id": "uXXizFIs",
+                    "hashes": {
+                        "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584",
+                        "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc"
+                    },
+                    "required_dependencies": [],
+                    "size": 72677,
+                    "date_published": "2026-03-24T18:31:50.491773Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "C9O2Jhli6POarOZE",
+            "pakku_links": [
+                "NNFYYpjjrpBrLxVl"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "irisshaders",
+                "modrinth": "iris"
+            },
+            "name": {
+                "curseforge": "Iris Shaders",
+                "modrinth": "Iris Shaders"
+            },
+            "id": {
+                "curseforge": "455508",
+                "modrinth": "YL57xq9U"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "iris-fabric-1.11.7+mc26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9015/108/iris-fabric-1.11.7+mc26.3.jar",
+                    "id": "9015108",
+                    "parent_id": "455508",
+                    "hashes": {
+                        "sha1": "fa03640ba1e4ef2f7ae3619c6373a06e46d0ba2c",
+                        "md5": "6e390346ffb4f04e670d7f0ffc04887f"
+                    },
+                    "required_dependencies": [
+                        "394468"
+                    ],
+                    "size": 2850938,
+                    "date_published": "2026-09-30T02:59:14.870Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "iris-fabric-1.11.7+mc26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/vTN4NRGW/iris-fabric-1.11.7+mc26.3.jar",
+                    "id": "vTN4NRGW",
+                    "parent_id": "YL57xq9U",
+                    "hashes": {
+                        "sha512": "d8d3312f77fc52a48e4a6cd836fda33669bdebcb4de0b8c0d30adc808b287330a533e0baef355cc1ce6336a26851d9775369a802a4666b7b7a6266af20088f42",
+                        "sha1": "fa03640ba1e4ef2f7ae3619c6373a06e46d0ba2c"
+                    },
+                    "required_dependencies": [
+                        "AANobbMI"
+                    ],
+                    "size": 2850938,
+                    "date_published": "2026-09-30T02:57:43.801379Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "VBLlQNkBcEVTC5pa",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "lithium",
+                "modrinth": "lithium"
+            },
+            "name": {
+                "curseforge": "Lithium (Fabric/NeoForge)",
+                "modrinth": "Lithium"
+            },
+            "id": {
+                "curseforge": "360438",
+                "modrinth": "gvQqBUqZ"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "lithium-fabric-0.26.4-mc26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9702/957/lithium-fabric-0.26.4-mc26.3.jar",
+                    "id": "9702957",
+                    "parent_id": "360438",
+                    "hashes": {
+                        "sha1": "b87fcae581c1ff1b3aac8314004c9d7616f90827",
+                        "md5": "b608b522a47ad556c1f14d9ea8fcbb07"
+                    },
+                    "required_dependencies": [],
+                    "size": 921530,
+                    "date_published": "2026-11-19T17:19:39.593Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "lithium-fabric-0.26.4+mc26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Lal8mJGR/lithium-fabric-0.26.4+mc26.3.jar",
+                    "id": "Lal8mJGR",
+                    "parent_id": "gvQqBUqZ",
+                    "hashes": {
+                        "sha512": "033f85813b0bcafe848a55dd741b9b1a30685dcdf774a922507bf63716b16bfd0fc12856ffc4ca3c76a36f6dc73310a7dfdc4b6dc9e35c21a4482627b1d30b85",
+                        "sha1": "b87fcae581c1ff1b3aac8314004c9d7616f90827"
+                    },
+                    "required_dependencies": [],
+                    "size": 921530,
+                    "date_published": "2026-11-19T17:19:43.055881Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "NNFYYpjjrpBrLxVl",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "sodium",
+                "modrinth": "sodium"
+            },
+            "name": {
+                "curseforge": "Sodium",
+                "modrinth": "Sodium"
+            },
+            "id": {
+                "curseforge": "394468",
+                "modrinth": "AANobbMI"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "sodium-fabric-0.9.4-beta.2-mc26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://edge.forgecdn.net/files/9799/920/sodium-fabric-0.9.4-beta.2-mc26.3.jar",
+                    "id": "9799920",
+                    "parent_id": "394468",
+                    "hashes": {
+                        "sha1": "636ecaf750d88e4eec47ce59ec36ab2d4851ac81",
+                        "md5": "d3d76f10566d768b754ce2f7dd76fb91"
+                    },
+                    "required_dependencies": [],
+                    "size": 1917754,
+                    "date_published": "2026-11-24T21:29:10.727Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "sodium-fabric-0.9.4-beta.2+mc26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/B2hHu7Uv/sodium-fabric-0.9.4-beta.2+mc26.3.jar",
+                    "id": "B2hHu7Uv",
+                    "parent_id": "AANobbMI",
+                    "hashes": {
+                        "sha512": "cddda6106e8bffe38497b8da399d21f5d698e339a4485bc80147ccd94db74eb711106ee82e2483947d3343c835597f20d58088433fffc98acc15ce6b6beb3ad7",
+                        "sha1": "636ecaf750d88e4eec47ce59ec36ab2d4851ac81"
+                    },
+                    "required_dependencies": [],
+                    "size": 1917754,
+                    "date_published": "2026-11-24T21:29:14.594070Z"
+                }
+            ]
+        }
+    ],
     "lockfile_version": 2
 }
