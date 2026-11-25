@@ -11,12 +11,67 @@
     "manifestType": "minecraftModpack",
     "manifestVersion": 1,
     "name": "mc-optimized",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "author": "",
     "files": [
         {
+            "projectID": 704346,
+            "fileID": 8964846,
+            "required": true
+        },
+        {
+            "projectID": 1434533,
+            "fileID": 8888869,
+            "required": true
+        },
+        {
+            "projectID": 1291862,
+            "fileID": 9436266,
+            "required": true
+        },
+        {
+            "projectID": 348521,
+            "fileID": 8884063,
+            "required": true
+        },
+        {
+            "projectID": 835847,
+            "fileID": 8958797,
+            "required": true
+        },
+        {
+            "projectID": 596224,
+            "fileID": 8964260,
+            "required": true
+        },
+        {
+            "projectID": 335493,
+            "fileID": 8888065,
+            "required": true
+        },
+        {
+            "projectID": 448233,
+            "fileID": 9752309,
+            "required": true
+        },
+        {
+            "projectID": 306612,
+            "fileID": 9773407,
+            "required": true
+        },
+        {
+            "projectID": 308769,
+            "fileID": 9106173,
+            "required": true
+        },
+        {
             "projectID": 459857,
             "fileID": 7806040,
+            "required": true
+        },
+        {
+            "projectID": 686911,
+            "fileID": 8905047,
             "required": true
         },
         {
@@ -25,13 +80,78 @@
             "required": true
         },
         {
+            "projectID": 1285307,
+            "fileID": 9381085,
+            "required": true
+        },
+        {
             "projectID": 360438,
             "fileID": 9702957,
             "required": true
         },
         {
+            "projectID": 308702,
+            "fileID": 9572671,
+            "required": true
+        },
+        {
+            "projectID": 1367508,
+            "fileID": 8973698,
+            "required": true
+        },
+        {
+            "projectID": 518319,
+            "fileID": 7807306,
+            "required": true
+        },
+        {
+            "projectID": 630104,
+            "fileID": 9398872,
+            "required": true
+        },
+        {
+            "projectID": 619986,
+            "fileID": 9495407,
+            "required": true
+        },
+        {
+            "projectID": 563977,
+            "fileID": 9011931,
+            "required": true
+        },
+        {
+            "projectID": 511319,
+            "fileID": 8966771,
+            "required": true
+        },
+        {
+            "projectID": 1655703,
+            "fileID": 9022938,
+            "required": true
+        },
+        {
             "projectID": 394468,
             "fileID": 8888037,
+            "required": true
+        },
+        {
+            "projectID": 447673,
+            "fileID": 9324192,
+            "required": true
+        },
+        {
+            "projectID": 667299,
+            "fileID": 8935498,
+            "required": true
+        },
+        {
+            "projectID": 574741,
+            "fileID": 9098297,
+            "required": true
+        },
+        {
+            "projectID": 849519,
+            "fileID": 9030239,
             "required": true
         }
     ],
