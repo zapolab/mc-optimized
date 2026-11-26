@@ -11,12 +11,17 @@
     "manifestType": "minecraftModpack",
     "manifestVersion": 1,
     "name": "mc-optimized",
-    "version": "0.0.4",
+    "version": "0.0.5",
     "author": "",
     "files": [
         {
             "projectID": 704346,
             "fileID": 8964846,
+            "required": true
+        },
+        {
+            "projectID": 949555,
+            "fileID": 8891658,
             "required": true
         },
         {
@@ -42,6 +47,11 @@
         {
             "projectID": 348521,
             "fileID": 8884063,
+            "required": true
+        },
+        {
+            "projectID": 1340480,
+            "fileID": 9675217,
             "required": true
         },
         {

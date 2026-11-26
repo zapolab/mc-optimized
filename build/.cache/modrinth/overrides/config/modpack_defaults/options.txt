@@ -1,0 +1,12 @@
+resourcePacks:["vanilla","continuity:glass_pane_culling_fix","continuity:default"]
+autoJump:false
+skipMultiplayerWarning:true
+onboardAccessibility:false
+renderDistance:12
+simulationDistance:10
+entityShadows:true
+biomeBlendRadius:2
+enableVsync:false
+maxFps:120
+graphicsMode:1
+ao:true
