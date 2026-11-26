@@ -2,6 +2,6 @@
     "name": "mc-optimized",
     "version": "0.0.4",
     "overrides": [
-        "config"
+        "settings"
     ]
 }
