@@ -81,6 +81,67 @@
             ]
         },
         {
+            "pakku_id": "4fgFyYn1l75C5T1U",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "badoptimizations",
+                "modrinth": "badoptimizations"
+            },
+            "name": {
+                "curseforge": "BadOptimizations",
+                "modrinth": "BadOptimizations"
+            },
+            "id": {
+                "curseforge": "949555",
+                "modrinth": "g96Z4WVZ"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "BadOptimizations-2.4.1-26.3-fabric.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8891/658/BadOptimizations-2.4.1-26.3-fabric.jar",
+                    "id": "8891658",
+                    "parent_id": "949555",
+                    "hashes": {
+                        "sha1": "4cc25ce6217326ff14169f5358921773297e9475",
+                        "md5": "1c768842bb1df69e9857d10aecf3817e"
+                    },
+                    "required_dependencies": [],
+                    "size": 60760,
+                    "date_published": "2026-09-16T00:15:53.133Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "BadOptimizations-2.4.1-26.3-fabric.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/Sp0ctspw/BadOptimizations-2.4.1-26.3-fabric.jar",
+                    "id": "Sp0ctspw",
+                    "parent_id": "g96Z4WVZ",
+                    "hashes": {
+                        "sha512": "048a0979807afb96bae7801b7445746c985081bb55fab9b80b286036234a9869cc84f83c40ab77a2600b7e06ad44178ee17935b706b751c9b38f87ebc6e180f8",
+                        "sha1": "4cc25ce6217326ff14169f5358921773297e9475"
+                    },
+                    "required_dependencies": [],
+                    "size": 60760,
+                    "date_published": "2026-09-16T00:15:53.996224Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "NuVkqaENpsDH0bvl",
             "pakku_links": [
                 "vES5hVOgbK8cO8Ez"
@@ -347,7 +408,7 @@
             ]
         },
         {
-            "pakku_id": "qxPSH9JVNBcI3fAe",
+            "pakku_id": "uSTv1nZEBZZTVxSi",
             "type": "MOD",
             "side": "BOTH",
             "slug": {
@@ -386,7 +447,7 @@
                 },
                 {
                     "type": "modrinth",
-                    "file_name": "cloth-config-fabric-26.3.161.jar",
+                    "file_name": "cloth-config-26.3.158.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -394,16 +455,86 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/x10ElkQ0/cloth-config-fabric-26.3.161.jar",
-                    "id": "x10ElkQ0",
+                    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/eZ3xIIuk/cloth-config-26.3.158.jar",
+                    "id": "eZ3xIIuk",
                     "parent_id": "9s6osm5g",
                     "hashes": {
-                        "sha512": "6c258fd152cc37d54d08e39a28bcf1e0bf663079f5c49dcd38d4065d9ec74b902de0c65f2bcea0525ed35e4a25da76b0f4c5e88255799e3abca3426d838f86d5",
-                        "sha1": "60a093c15cd1a4c9791648445f06cf1af5c6b35a"
+                        "sha512": "baceff3b69ac4277831b7fc150a485e54492d987e778a33330a3b75354bcf2b3d0c968519645be919013243e766a35cf638caa418a46a9f81c9099f0728d3d03",
+                        "sha1": "41596f189fbea3bb835a8fd62619ee4092ff4882"
                     },
                     "required_dependencies": [],
-                    "size": 1135028,
-                    "date_published": "2026-11-25T09:37:28.914643Z"
+                    "size": 1134981,
+                    "date_published": "2026-09-15T03:38:34.451316Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "a9q1MndJvmlIFcnl",
+            "pakku_links": [
+                "QZgBxeJuNxfFbM2W"
+            ],
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "curseforge": "configmanager",
+                "modrinth": "configmanager"
+            },
+            "name": {
+                "curseforge": "Config Manager",
+                "modrinth": "Config Manager"
+            },
+            "id": {
+                "curseforge": "1340480",
+                "modrinth": "jlNms3Jp"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "ConfigManager-fabric-26.3-1.1.4.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9675/217/ConfigManager-fabric-26.3-1.1.4.jar",
+                    "id": "9675217",
+                    "parent_id": "1340480",
+                    "hashes": {
+                        "sha1": "13fe50ecc8aba1e684e5d30c0287bfb868d135c0",
+                        "md5": "d2803dc21a3849959ae50ea8a4b65aa7"
+                    },
+                    "required_dependencies": [],
+                    "size": 87391,
+                    "date_published": "2026-11-17T23:23:52.990Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "ConfigManager-fabric-26.3-1.1.4.jar",
+                    "mc_versions": [
+                        "26.1.2",
+                        "26.2",
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/jlNms3Jp/versions/okecULrz/ConfigManager-fabric-26.3-1.1.4.jar",
+                    "id": "okecULrz",
+                    "parent_id": "jlNms3Jp",
+                    "hashes": {
+                        "sha512": "afa99b575ec46f79929710dbca2b2afab1567a217753a91f33b6d27d35734070cb1af2e509e602850d7848985686284d4dcd7211c7a1b8048bee663b33e24de6",
+                        "sha1": "13fe50ecc8aba1e684e5d30c0287bfb868d135c0"
+                    },
+                    "required_dependencies": [
+                        "mOgUt4GM"
+                    ],
+                    "size": 87391,
+                    "date_published": "2026-11-17T23:23:52.157912Z"
                 }
             ]
         },
@@ -746,6 +877,81 @@
                     ],
                     "size": 1522839,
                     "date_published": "2026-11-22T14:40:15.315447Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "gvnXPk8TlN1cH0es",
+            "pakku_links": [
+                "V8eU8uIQWz1mw1Ei",
+                "bvyajUJSprSLeknq",
+                "igb4Fv3msC1RtOWy",
+                "XwtiSMpW58iYIMXx"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "evergreenhud",
+                "modrinth": "evergreenhud"
+            },
+            "name": {
+                "curseforge": "EvergreenHUD",
+                "modrinth": "EvergreenHUD (FPS / CPS / Keystrokes HUD)"
+            },
+            "id": {
+                "curseforge": "460419",
+                "modrinth": "1yIQcc2b"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "evergreenhud-3.9.18+26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/1yIQcc2b/versions/rif8eRQs/evergreenhud-3.9.18+26.3.jar",
+                    "id": "rif8eRQs",
+                    "parent_id": "1yIQcc2b",
+                    "hashes": {
+                        "sha512": "753a8e6ec9e7f5a7c6c8293aea5b76e7cd1b66b11332c61374a64c83d064a98d6f7b82ae3d3880ba0fd1cf40c2520c4ff9864ad99a66058ac506511c8ac00caf",
+                        "sha1": "237a6d6be2cb22d2aa67e6b842e1fd7c5955f6f8"
+                    },
+                    "required_dependencies": [
+                        "AibBIVmj",
+                        "P7dR8mSH",
+                        "Ha28R6CL"
+                    ],
+                    "size": 1110391,
+                    "date_published": "2026-11-11T22:50:52.798718Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "evergreenhud-3.9.18-26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9566/115/evergreenhud-3.9.18-26.3.jar",
+                    "id": "9566115",
+                    "parent_id": "460419",
+                    "hashes": {
+                        "sha1": "237a6d6be2cb22d2aa67e6b842e1fd7c5955f6f8",
+                        "md5": "d88a213c359d8963b04b15fb60951065"
+                    },
+                    "required_dependencies": [
+                        "306612",
+                        "308769",
+                        "1148006"
+                    ],
+                    "size": 1110391,
+                    "date_published": "2026-11-11T22:50:53.123Z"
                 }
             ]
         },
@@ -1524,7 +1730,7 @@
                 "pNTWOyO4HHrgNDFd",
                 "nXj0xbjNXXxaUsin",
                 "smoDBeCPpaRXqzN9",
-                "qxPSH9JVNBcI3fAe"
+                "uSTv1nZEBZZTVxSi"
             ],
             "type": "MOD",
             "side": "CLIENT",
@@ -1588,6 +1794,151 @@
                     ],
                     "size": 297173,
                     "date_published": "2026-11-01T19:48:15.653Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "XwtiSMpW58iYIMXx",
+            "pakku_links": [
+                "igb4Fv3msC1RtOWy",
+                "bvyajUJSprSLeknq",
+                "mBu6rfS6xLeS0hmj"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "oneconfig",
+                "modrinth": "oneconfig"
+            },
+            "name": {
+                "curseforge": "OneConfig",
+                "modrinth": "OneConfig"
+            },
+            "id": {
+                "curseforge": "1148006",
+                "modrinth": "AibBIVmj"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "OneConfig-26.3-fabric-1.9.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/wYYxyVB7/OneConfig-26.3-fabric-1.9.3.jar",
+                    "id": "wYYxyVB7",
+                    "parent_id": "AibBIVmj",
+                    "hashes": {
+                        "sha512": "71880e53c0031999dc66af498780262bcbd9e0a6cb5235b4ad22cdc3dd8dbe2e789f7df14fe9449e1935f48883a7541a949355797251653f95cbdac507fdab8f",
+                        "sha1": "916f4a9df61019f3c88b559a8f7bdd48ed2c39e3"
+                    },
+                    "required_dependencies": [
+                        "Ha28R6CL",
+                        "P7dR8mSH",
+                        "eHe8QhtD"
+                    ],
+                    "size": 13648211,
+                    "date_published": "2026-11-23T00:15:49.856953Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "OneConfig-26.3-fabric-1.9.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9763/910/OneConfig-26.3-fabric-1.9.3.jar",
+                    "id": "9763910",
+                    "parent_id": "1148006",
+                    "hashes": {
+                        "sha1": "916f4a9df61019f3c88b559a8f7bdd48ed2c39e3",
+                        "md5": "7821c6b127e754f31539bc9f7413505e"
+                    },
+                    "required_dependencies": [
+                        "1569167",
+                        "308769",
+                        "306612"
+                    ],
+                    "size": 13648211,
+                    "date_published": "2026-11-23T00:15:16.490Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "mBu6rfS6xLeS0hmj",
+            "pakku_links": [
+                "igb4Fv3msC1RtOWy",
+                "bvyajUJSprSLeknq"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "polycompose",
+                "modrinth": "polycompose"
+            },
+            "name": {
+                "curseforge": "PolyCompose",
+                "modrinth": "PolyCompose"
+            },
+            "id": {
+                "curseforge": "1569167",
+                "modrinth": "eHe8QhtD"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "polycompose-26.3-fabric-3.0.9.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9799/627/polycompose-26.3-fabric-3.0.9.jar",
+                    "id": "9799627",
+                    "parent_id": "1569167",
+                    "hashes": {
+                        "sha1": "967871b03e4c2d17315f8306a1d98aa67a76888b",
+                        "md5": "d4c2aa92d52a5d02c99d732b9d098488"
+                    },
+                    "required_dependencies": [
+                        "308769",
+                        "306612"
+                    ],
+                    "size": 15799727,
+                    "date_published": "2026-11-24T21:16:22.600Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "polycompose-26.3-fabric-3.0.9.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/r5o1dNbo/polycompose-26.3-fabric-3.0.9.jar",
+                    "id": "r5o1dNbo",
+                    "parent_id": "eHe8QhtD",
+                    "hashes": {
+                        "sha512": "6e868bf9b89be4bbd83982f417caa7dcf9486f6e90f9b4a764da0e7ef9eda05a417113e07e6202e4fc03981b25a2991b52ed4ef74d4e38399a7e9fe68ce0707b",
+                        "sha1": "967871b03e4c2d17315f8306a1d98aa67a76888b"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH",
+                        "Ha28R6CL"
+                    ],
+                    "size": 15799727,
+                    "date_published": "2026-11-24T21:16:54.409767Z"
                 }
             ]
         },
