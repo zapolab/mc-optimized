@@ -1318,7 +1318,7 @@
             "pakku_id": "QZgBxeJuNxfFbM2W",
             "pakku_links": [
                 "bvyajUJSprSLeknq",
-                "sIZcaUqS7qUOXOVi"
+                "reyPUXS6RcD3zEJZ"
             ],
             "type": "MOD",
             "side": "CLIENT",
@@ -1927,40 +1927,61 @@
             ]
         },
         {
-            "pakku_id": "sIZcaUqS7qUOXOVi",
+            "pakku_id": "reyPUXS6RcD3zEJZ",
             "type": "MOD",
             "side": "BOTH",
             "slug": {
+                "curseforge": "text-placeholder-api",
                 "modrinth": "placeholder-api"
             },
             "name": {
+                "curseforge": "Text Placeholder API",
                 "modrinth": "Text Placeholder API"
             },
             "id": {
+                "curseforge": "1037459",
                 "modrinth": "eXts2L7r"
             },
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "placeholder-api-3.2.0+26.3.jar",
+                    "file_name": "placeholder-api-3.1.0-beta.1+26.2.jar",
                     "mc_versions": [
-                        "26.3",
-                        "26.3-pre-3"
+                        "26.2",
+                        "26.2-pre-1"
                     ],
                     "loaders": [
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/lXytLqWj/placeholder-api-3.2.0+26.3.jar",
-                    "id": "lXytLqWj",
+                    "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/NDqH16LT/placeholder-api-3.1.0-beta.1+26.2.jar",
+                    "id": "NDqH16LT",
                     "parent_id": "eXts2L7r",
                     "hashes": {
-                        "sha512": "eb2bb31e51068aad2581b7864ea7b11b1209ba1c2b27551cd5837d9b312b818b73bb47c06374b46b99b73401c62c6b6c115f702c55aed6afd467ad8ad6448de4",
-                        "sha1": "4c455faa6333dbaef72cedbb91fe4a2a03176741"
+                        "sha512": "07b6fc802559d54ec6577f6e2788926ef391d755206c2bfb0528280977885cae4bc0c517d8a53eb6f34092015ebe6c41210627d255aa6504662daefa8fb76397",
+                        "sha1": "99b57ccc1d4323c4ef71887828dac25ce4ce2103"
                     },
                     "required_dependencies": [],
-                    "size": 254959,
-                    "date_published": "2026-09-09T09:23:44.714312Z"
+                    "size": 254973,
+                    "date_published": "2026-05-27T20:57:38.795530Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "placeholder-api-3.1.0-beta.1+26.2.jar",
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8271/471/placeholder-api-3.1.0-beta.1+26.2.jar",
+                    "id": "8271471",
+                    "parent_id": "1037459",
+                    "hashes": {
+                        "sha1": "99b57ccc1d4323c4ef71887828dac25ce4ce2103",
+                        "md5": "2acee95d87c4e626781880017e3ee03d"
+                    },
+                    "required_dependencies": [],
+                    "size": 254973,
+                    "date_published": "2026-06-18T08:29:11.280Z"
                 }
             ]
         },
