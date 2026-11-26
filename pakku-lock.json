@@ -149,6 +149,138 @@
             ]
         },
         {
+            "pakku_id": "3NxESbKCgGaT1ib0",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "better-mount-hud",
+                "modrinth": "better-mount-hud"
+            },
+            "name": {
+                "curseforge": "Better Mount HUD",
+                "modrinth": "Better Mount HUD"
+            },
+            "id": {
+                "curseforge": "475358",
+                "modrinth": "kqJFAPU9"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "bettermounthud-1.3.1.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8280/974/bettermounthud-1.3.1.jar",
+                    "id": "8280974",
+                    "parent_id": "475358",
+                    "hashes": {
+                        "sha1": "f86040d5010c7aad1c677c7a7fefe52d3b386abd",
+                        "md5": "22c665b2e8ea22d26368cb20116ea8c1"
+                    },
+                    "required_dependencies": [],
+                    "size": 20780,
+                    "date_published": "2026-06-19T16:33:25.637Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "bettermounthud-1.3.1.jar",
+                    "mc_versions": [
+                        "26.2",
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/kqJFAPU9/versions/M3Fe5t0L/bettermounthud-1.3.1.jar",
+                    "id": "M3Fe5t0L",
+                    "parent_id": "kqJFAPU9",
+                    "hashes": {
+                        "sha512": "c7fff6ddc463178f7154d433a9dfe21443732d1f70f450a5e03860f631adb2f6a445d72fb59ac017f014add4881edf59d9960e9163d6d497d117bd16a8ae5295",
+                        "sha1": "f86040d5010c7aad1c677c7a7fefe52d3b386abd"
+                    },
+                    "required_dependencies": [],
+                    "size": 20780,
+                    "date_published": "2026-06-19T16:29:22.170469Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "wDd2q9Ahyteu7ZZr",
+            "pakku_links": [
+                "bvyajUJSprSLeknq"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "bettergrassify",
+                "modrinth": "bettergrassify"
+            },
+            "name": {
+                "curseforge": "BetterGrassify",
+                "modrinth": "BetterGrassify"
+            },
+            "id": {
+                "curseforge": "1026394",
+                "modrinth": "m5T5xmUy"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "BetterGrassify-1.8.8+fabric.26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8896/505/BetterGrassify-1.8.8+fabric.26.3.jar",
+                    "id": "8896505",
+                    "parent_id": "1026394",
+                    "hashes": {
+                        "sha1": "626f74d3265d140f80ebb5ca1703f43ba07ff1bd",
+                        "md5": "c1c160ed83955ab9f306b0535e29d4a5"
+                    },
+                    "required_dependencies": [
+                        "306612"
+                    ],
+                    "size": 89214,
+                    "date_published": "2026-09-16T15:57:36.393Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "BetterGrassify-1.8.8+fabric.26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/m5T5xmUy/versions/8qcmuwZa/BetterGrassify-1.8.8+fabric.26.3.jar",
+                    "id": "8qcmuwZa",
+                    "parent_id": "m5T5xmUy",
+                    "hashes": {
+                        "sha512": "14cd361bb1f56d207a3e811a25d4af9bfc76d52bcd7bd9aad73ca8f334a7226ff3cb69d9890d4fc3cdd83eb4b630077b36870dcaff8149be178207ee2a9ea90d",
+                        "sha1": "626f74d3265d140f80ebb5ca1703f43ba07ff1bd"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 89214,
+                    "date_published": "2026-09-16T15:57:36.595673Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "Lww1zYURSCUCdXYO",
             "pakku_links": [
                 "bvyajUJSprSLeknq"
@@ -215,7 +347,7 @@
             ]
         },
         {
-            "pakku_id": "kr5AMwAv3ibUT1Gg",
+            "pakku_id": "qxPSH9JVNBcI3fAe",
             "type": "MOD",
             "side": "BOTH",
             "slug": {
@@ -254,7 +386,7 @@
                 },
                 {
                     "type": "modrinth",
-                    "file_name": "cloth-config-fabric-26.3.159.jar",
+                    "file_name": "cloth-config-fabric-26.3.161.jar",
                     "mc_versions": [
                         "26.3"
                     ],
@@ -262,16 +394,85 @@
                         "fabric"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/fg2uyxOW/cloth-config-fabric-26.3.159.jar",
-                    "id": "fg2uyxOW",
+                    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/x10ElkQ0/cloth-config-fabric-26.3.161.jar",
+                    "id": "x10ElkQ0",
                     "parent_id": "9s6osm5g",
                     "hashes": {
-                        "sha512": "8924e19d41845096724fa10f3717bc51964a0edbbbcad0ff1e6c6187a398b08f356e49579a657c2dc44a7f92e3850771f3ca70bf8c1f654de60425163b91dbb1",
-                        "sha1": "9a5cce069380a2047250831dcb19f4ef1b15872d"
+                        "sha512": "6c258fd152cc37d54d08e39a28bcf1e0bf663079f5c49dcd38d4065d9ec74b902de0c65f2bcea0525ed35e4a25da76b0f4c5e88255799e3abca3426d838f86d5",
+                        "sha1": "60a093c15cd1a4c9791648445f06cf1af5c6b35a"
                     },
                     "required_dependencies": [],
-                    "size": 1135009,
-                    "date_published": "2026-09-23T07:00:48.136714Z"
+                    "size": 1135028,
+                    "date_published": "2026-11-25T09:37:28.914643Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "6oxTPtUVv7pID4Lf",
+            "pakku_links": [
+                "bvyajUJSprSLeknq"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "continuity",
+                "modrinth": "continuity"
+            },
+            "name": {
+                "curseforge": "Continuity",
+                "modrinth": "Continuity"
+            },
+            "id": {
+                "curseforge": "531351",
+                "modrinth": "1IjD5062"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "continuity-3.0.1+26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8892/594/continuity-3.0.1+26.3.jar",
+                    "id": "8892594",
+                    "parent_id": "531351",
+                    "hashes": {
+                        "sha1": "63d51781b2c87e3b4b4ca98a133db8c98d3f2afb",
+                        "md5": "fc9ba23f0b9a2ff6ed2c8e906091a0ab"
+                    },
+                    "required_dependencies": [
+                        "306612"
+                    ],
+                    "size": 1002033,
+                    "date_published": "2026-09-16T03:24:04.853Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "continuity-3.0.1+26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/1IjD5062/versions/Jt2sCWTQ/continuity-3.0.1+26.3.jar",
+                    "id": "Jt2sCWTQ",
+                    "parent_id": "1IjD5062",
+                    "hashes": {
+                        "sha512": "1ec1e3b2f73c26b19445d664822a8936e9076f4d8855a2ed5fac19786daa8da42da8fdc9526c4a53c227a82819a87ad8e73d5b4fc003f6519c50454c33014f04",
+                        "sha1": "63d51781b2c87e3b4b4ca98a133db8c98d3f2afb"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 1002033,
+                    "date_published": "2026-09-16T03:20:55.014943Z"
                 }
             ]
         },
@@ -480,7 +681,7 @@
             ]
         },
         {
-            "pakku_id": "9xrZjz4MPHqyhick",
+            "pakku_id": "oAZ3jPXud0zCZ906",
             "pakku_links": [
                 "bvyajUJSprSLeknq"
             ],
@@ -979,6 +1180,78 @@
             ]
         },
         {
+            "pakku_id": "bn3jUD5QvkUdvd3y",
+            "pakku_links": [
+                "bvyajUJSprSLeknq"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "lambdynamiclights",
+                "modrinth": "lambdynamiclights"
+            },
+            "name": {
+                "curseforge": "LambDynamicLights",
+                "modrinth": "LambDynamicLights - Dynamic Lights"
+            },
+            "id": {
+                "curseforge": "393442",
+                "modrinth": "yBW8D80W"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "lambdynamiclights-4.13.0+26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "neoforge",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8890/400/lambdynamiclights-4.13.0+26.3.jar",
+                    "id": "8890400",
+                    "parent_id": "393442",
+                    "hashes": {
+                        "sha1": "18c8ab40f03219bfcf809a83db6e3958ed8bb866",
+                        "md5": "613e6680a71a0eae85446413367485c7"
+                    },
+                    "required_dependencies": [
+                        "306612"
+                    ],
+                    "size": 1345715,
+                    "date_published": "2026-09-15T21:15:18.950Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "lambdynamiclights-4.13.0+26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "neoforge",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/rylKnJ4M/lambdynamiclights-4.13.0+26.3.jar",
+                    "id": "rylKnJ4M",
+                    "parent_id": "yBW8D80W",
+                    "hashes": {
+                        "sha512": "67c37ca7d619bd7f2b0dc02217070c20e34fb3bb3363d4e23f5ef9ca90b1b58adb223fab73639a3499d366497316f1eb297d2759f3ffb976467b4759f784619d",
+                        "sha1": "18c8ab40f03219bfcf809a83db6e3958ed8bb866"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 1345715,
+                    "date_published": "2026-09-15T17:28:28.029332Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "VBLlQNkBcEVTC5pa",
             "type": "MOD",
             "side": "BOTH",
@@ -1246,9 +1519,12 @@
             ]
         },
         {
-            "pakku_id": "YqVjocvkVLOE3hCT",
+            "pakku_id": "HoY4PujkLQoOKwEc",
             "pakku_links": [
-                "kr5AMwAv3ibUT1Gg"
+                "pNTWOyO4HHrgNDFd",
+                "nXj0xbjNXXxaUsin",
+                "smoDBeCPpaRXqzN9",
+                "qxPSH9JVNBcI3fAe"
             ],
             "type": "MOD",
             "side": "CLIENT",
@@ -1312,149 +1588,6 @@
                     ],
                     "size": 297173,
                     "date_published": "2026-11-01T19:48:15.653Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "LslqkylTzFikEOBC",
-            "pakku_links": [
-                "igb4Fv3msC1RtOWy",
-                "bvyajUJSprSLeknq"
-            ],
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "curseforge": "optigui",
-                "modrinth": "optigui"
-            },
-            "name": {
-                "curseforge": "OptiGUI",
-                "modrinth": "OptiGUI"
-            },
-            "id": {
-                "curseforge": "619986",
-                "modrinth": "JuksLGBQ"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "optigui-2.3.0-beta.11-26.3.jar",
-                    "mc_versions": [
-                        "26.3"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "quilt"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9495/407/optigui-2.3.0-beta.11-26.3.jar",
-                    "id": "9495407",
-                    "parent_id": "619986",
-                    "hashes": {
-                        "sha1": "97a312e0a545814a0bb83b3dc8e897abac720525",
-                        "md5": "ff8b167ade90189272fec391b6abbfc2"
-                    },
-                    "required_dependencies": [
-                        "308769",
-                        "306612"
-                    ],
-                    "size": 609584,
-                    "date_published": "2026-11-07T16:41:11.457Z"
-                },
-                {
-                    "type": "modrinth",
-                    "file_name": "optigui-2.3.0-beta.11+26.3.jar",
-                    "mc_versions": [
-                        "26.3"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "quilt"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/JuksLGBQ/versions/rRPZGCYn/optigui-2.3.0-beta.11+26.3.jar",
-                    "id": "rRPZGCYn",
-                    "parent_id": "JuksLGBQ",
-                    "hashes": {
-                        "sha512": "e973a9a54774ec1bc5a6d7009feb3816b0179ae0f41a56ad0fb331734f96c157f35e68375b858c729ecfe45885c2d198a7301b658ffeee34770429b0de61520f",
-                        "sha1": "97a312e0a545814a0bb83b3dc8e897abac720525"
-                    },
-                    "required_dependencies": [
-                        "Ha28R6CL",
-                        "P7dR8mSH"
-                    ],
-                    "size": 609584,
-                    "date_published": "2026-11-07T16:41:13.295907Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "gjnMhXfzoqqR5b0l",
-            "pakku_links": [
-                "bvyajUJSprSLeknq"
-            ],
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "curseforge": "puzzle",
-                "modrinth": "puzzle"
-            },
-            "name": {
-                "curseforge": "Puzzle",
-                "modrinth": "Puzzle"
-            },
-            "id": {
-                "curseforge": "563977",
-                "modrinth": "3IuO68q1"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "puzzle-fabric-2.3.1+26.3.jar",
-                    "mc_versions": [
-                        "26.3"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9011/931/puzzle-fabric-2.3.1+26.3.jar",
-                    "id": "9011931",
-                    "parent_id": "563977",
-                    "hashes": {
-                        "sha1": "323a50c8f8385d366985d1e67f73d3c595199448",
-                        "md5": "2b860d1b0f82027301ed08d878d00a97"
-                    },
-                    "required_dependencies": [
-                        "306612"
-                    ],
-                    "size": 97291,
-                    "date_published": "2026-09-29T18:38:36.260Z"
-                },
-                {
-                    "type": "modrinth",
-                    "file_name": "puzzle-fabric-2.3.1+26.3.jar",
-                    "mc_versions": [
-                        "26.3"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "quilt"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/3IuO68q1/versions/zLgrUpvu/puzzle-fabric-2.3.1+26.3.jar",
-                    "id": "zLgrUpvu",
-                    "parent_id": "3IuO68q1",
-                    "hashes": {
-                        "sha512": "677ee8736eb6a00e3e8ac2b4e60e5771d3c6ca3e44f73b099b78cfef22b5ffc3b851ef931f902d8a668648cb6261ee1c531d8a607e2603e81230c3e132dc3fb8",
-                        "sha1": "323a50c8f8385d366985d1e67f73d3c595199448"
-                    },
-                    "required_dependencies": [
-                        "P7dR8mSH"
-                    ],
-                    "size": 97291,
-                    "date_published": "2026-09-29T18:38:36.407884Z"
                 }
             ]
         },
@@ -1720,6 +1853,76 @@
                     ],
                     "size": 481973,
                     "date_published": "2026-10-25T16:42:27.590Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "H06thjHpASDZCu9n",
+            "pakku_links": [
+                "vES5hVOgbK8cO8Ez"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "sodium-shadowy-path-blocks",
+                "modrinth": "sodium-shadowy-path-blocks"
+            },
+            "name": {
+                "curseforge": "Sodium Shadowy Path Blocks (SSPB)",
+                "modrinth": "Sodium Shadowy Path Blocks (SSPB)"
+            },
+            "id": {
+                "curseforge": "556408",
+                "modrinth": "EIa1eiMm"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "sodium-shadowy-path-blocks-fabric-8.0.0.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8900/279/sodium-shadowy-path-blocks-fabric-8.0.0.jar",
+                    "id": "8900279",
+                    "parent_id": "556408",
+                    "hashes": {
+                        "sha1": "9d5d153d39700683ffbf62afd0e965eb86113382",
+                        "md5": "1493d6a2d91803363820ac16758c64cb"
+                    },
+                    "required_dependencies": [
+                        "394468"
+                    ],
+                    "size": 70232,
+                    "date_published": "2026-09-17T01:58:58.297Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "sodium-shadowy-path-blocks-fabric-8.0.0.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/EIa1eiMm/versions/gobiZrtK/sodium-shadowy-path-blocks-fabric-8.0.0.jar",
+                    "id": "gobiZrtK",
+                    "parent_id": "EIa1eiMm",
+                    "hashes": {
+                        "sha512": "20525c70a74242ef182e48ed16077f768a0f4d6b4b4ca6fd8cffcd93866c217de7d61af0c7cfe63c7330e0fd7c8ad6bb6c6b1fcc3605a59f9229e20718f4a0ee",
+                        "sha1": "9d5d153d39700683ffbf62afd0e965eb86113382"
+                    },
+                    "required_dependencies": [
+                        "AANobbMI"
+                    ],
+                    "size": 70232,
+                    "date_published": "2026-09-17T01:58:59.693118Z"
                 }
             ]
         },
