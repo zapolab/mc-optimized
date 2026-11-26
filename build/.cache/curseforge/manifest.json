@@ -11,7 +11,7 @@
     "manifestType": "minecraftModpack",
     "manifestVersion": 1,
     "name": "mc-optimized",
-    "version": "0.0.2",
+    "version": "0.0.4",
     "author": "",
     "files": [
         {
@@ -25,6 +25,16 @@
             "required": true
         },
         {
+            "projectID": 475358,
+            "fileID": 8280974,
+            "required": true
+        },
+        {
+            "projectID": 1026394,
+            "fileID": 8896505,
+            "required": true
+        },
+        {
             "projectID": 1291862,
             "fileID": 9436266,
             "required": true
@@ -32,6 +42,11 @@
         {
             "projectID": 348521,
             "fileID": 8884063,
+            "required": true
+        },
+        {
+            "projectID": 531351,
+            "fileID": 8892594,
             "required": true
         },
         {
@@ -85,6 +100,11 @@
             "required": true
         },
         {
+            "projectID": 393442,
+            "fileID": 8890400,
+            "required": true
+        },
+        {
             "projectID": 360438,
             "fileID": 9702957,
             "required": true
@@ -110,16 +130,6 @@
             "required": true
         },
         {
-            "projectID": 619986,
-            "fileID": 9495407,
-            "required": true
-        },
-        {
-            "projectID": 563977,
-            "fileID": 9011931,
-            "required": true
-        },
-        {
             "projectID": 511319,
             "fileID": 8966771,
             "required": true
@@ -137,6 +147,16 @@
         {
             "projectID": 447673,
             "fileID": 9324192,
+            "required": true
+        },
+        {
+            "projectID": 556408,
+            "fileID": 8900279,
+            "required": true
+        },
+        {
+            "projectID": 1037459,
+            "fileID": 8271471,
             "required": true
         },
         {
