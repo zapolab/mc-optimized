@@ -1,0 +1,9 @@
+{
+  "optimizeChests": true,
+  "optimizeSigns": true,
+  "optimizeBeds": true,
+  "optimizeBanners": true,
+  "optimizeShulkerBoxes": true,
+  "optimizeBells": true,
+  "optimizeDecoratedPots": true
+}

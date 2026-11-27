@@ -1,0 +1,12 @@
+{
+    "name": "mc-optimized-extra",
+    "version": "0.0.1",
+    "overrides": [
+        "config"
+    ],
+    "projects": {
+        "configmanager": {
+            "side": "CLIENT"
+        }
+    }
+}
