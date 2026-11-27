@@ -1,7 +1,0 @@
-[light_sources]
-mode = "fancy"
-
-[light_sources.settings]
-entities = true
-block_entities = true
-water_sensitive_check = true
