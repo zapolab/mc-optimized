@@ -1,0 +1,2 @@
+minimapSize:100
+minimapOpacity:80.0
