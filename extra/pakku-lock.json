@@ -81,6 +81,74 @@
             ]
         },
         {
+            "pakku_id": "hTsSflJO79re53Gp",
+            "pakku_links": [
+                "bvyajUJSprSLeknq"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "appleskin",
+                "modrinth": "appleskin"
+            },
+            "name": {
+                "curseforge": "AppleSkin",
+                "modrinth": "AppleSkin"
+            },
+            "id": {
+                "curseforge": "248787",
+                "modrinth": "EsAfCjCV"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "appleskin-fabric-mc26.3-3.0.10.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8907/912/appleskin-fabric-mc26.3-3.0.10.jar",
+                    "id": "8907912",
+                    "parent_id": "248787",
+                    "hashes": {
+                        "sha1": "3d19e40c5f97186857db98e622c01c2cd0030497",
+                        "md5": "8e1c81bffa2830438600f52d15e251ed"
+                    },
+                    "required_dependencies": [
+                        "306612"
+                    ],
+                    "size": 180194,
+                    "date_published": "2026-09-17T23:56:19.790Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "appleskin-fabric-mc26.3-3.0.10.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/PHjDtQay/appleskin-fabric-mc26.3-3.0.10.jar",
+                    "id": "PHjDtQay",
+                    "parent_id": "EsAfCjCV",
+                    "hashes": {
+                        "sha512": "17d257af419b7530aa8617c2e8c0e4bbfabcf888f26655790e0188e7957e0bcd931f85f9a4c69fd27e889dee5082cf7b2b8741a14a6ed4425e9ef4bfe13a8b8c",
+                        "sha1": "3d19e40c5f97186857db98e622c01c2cd0030497"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 180194,
+                    "date_published": "2026-09-17T23:59:34.368560Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "4fgFyYn1l75C5T1U",
             "type": "MOD",
             "side": "CLIENT",
@@ -408,6 +476,77 @@
             ]
         },
         {
+            "pakku_id": "m6L8sq2OMqBr1fQF",
+            "pakku_links": [
+                "QZgBxeJuNxfFbM2W",
+                "uSTv1nZEBZZTVxSi"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "clientsort",
+                "modrinth": "clientsort"
+            },
+            "name": {
+                "curseforge": "Client Sort",
+                "modrinth": "Client Sort"
+            },
+            "id": {
+                "curseforge": "1049891",
+                "modrinth": "K0AkAin6"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "clientsort-fabric-3.104.1+26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8978/806/clientsort-fabric-3.104.1+26.3.jar",
+                    "id": "8978806",
+                    "parent_id": "1049891",
+                    "hashes": {
+                        "sha1": "67e387be65948474f0dced76692af461ea98f829",
+                        "md5": "17919920074d38077b58d0efca0071ed"
+                    },
+                    "required_dependencies": [
+                        "308702",
+                        "348521"
+                    ],
+                    "size": 356993,
+                    "date_published": "2026-09-26T07:48:09.050Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "clientsort-fabric-3.104.1+26.3.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/K0AkAin6/versions/UWMryUad/clientsort-fabric-3.104.1+26.3.jar",
+                    "id": "UWMryUad",
+                    "parent_id": "K0AkAin6",
+                    "hashes": {
+                        "sha512": "99554db1c60c149f0fa0e6238d397d6cff2408bcfbdf111f9f2e5c701fa4db3d5e516cd5a5248319f64dda6a6676f350e2d29932f35cb2ad5340c13d682f04ec",
+                        "sha1": "96cbf8e292a1c5325f0050af1091ea778b967578"
+                    },
+                    "required_dependencies": [
+                        "9s6osm5g",
+                        "mOgUt4GM"
+                    ],
+                    "size": 356994,
+                    "date_published": "2026-09-26T07:47:55.092334Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "uSTv1nZEBZZTVxSi",
             "type": "MOD",
             "side": "BOTH",
@@ -474,7 +613,7 @@
                 "QZgBxeJuNxfFbM2W"
             ],
             "type": "MOD",
-            "side": "SERVER",
+            "side": "CLIENT",
             "slug": {
                 "curseforge": "configmanager",
                 "modrinth": "configmanager"
@@ -808,6 +947,76 @@
                     ],
                     "size": 189474,
                     "date_published": "2026-09-15T17:38:17.792726Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "qVE4jKvmph8K4KsK",
+            "pakku_links": [
+                "EnbtuMcy5xn8kK1q",
+                "bvyajUJSprSLeknq"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "enchantment-descriptions",
+                "modrinth": "enchantment-descriptions"
+            },
+            "name": {
+                "curseforge": "Enchantment Descriptions",
+                "modrinth": "Enchantment Descriptions"
+            },
+            "id": {
+                "curseforge": "250419",
+                "modrinth": "UVtY3ZAC"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "EnchantmentDescriptions-fabric-MC26.3-26.3.0.2.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8993/538/EnchantmentDescriptions-fabric-MC26.3-26.3.0.2.jar",
+                    "id": "8993538",
+                    "parent_id": "250419",
+                    "hashes": {
+                        "sha1": "df05cffc9b065262262e649dd90da0defb70f31a",
+                        "md5": "2c57871918d7bbf09170d23fe5d0ee8b"
+                    },
+                    "required_dependencies": [
+                        "1023259"
+                    ],
+                    "size": 81219,
+                    "date_published": "2026-09-27T19:19:25.987Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "EnchantmentDescriptions-fabric-MC26.3-26.3.0.2.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/UVtY3ZAC/versions/uZf2qbql/EnchantmentDescriptions-fabric-MC26.3-26.3.0.2.jar",
+                    "id": "uZf2qbql",
+                    "parent_id": "UVtY3ZAC",
+                    "hashes": {
+                        "sha512": "143438ec287a5b591c64d527714d499086d20b3c8d87df35728249ab35cebaa2eba885e458bd3a9ca8b349be2ffb497308507c8bbce0e251437f43ab02d376e7",
+                        "sha1": "df05cffc9b065262262e649dd90da0defb70f31a"
+                    },
+                    "required_dependencies": [
+                        "aaRl8GiW",
+                        "P7dR8mSH"
+                    ],
+                    "size": 81219,
+                    "date_published": "2026-09-27T19:19:33.727970Z"
                 }
             ]
         },
@@ -1723,6 +1932,72 @@
             ]
         },
         {
+            "pakku_id": "EnbtuMcy5xn8kK1q",
+            "pakku_links": [
+                "bvyajUJSprSLeknq"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "prickle",
+                "modrinth": "prickle"
+            },
+            "name": {
+                "curseforge": "Prickle",
+                "modrinth": "Prickle"
+            },
+            "id": {
+                "curseforge": "1023259",
+                "modrinth": "aaRl8GiW"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "PrickleMC-fabric-MC26.3-26.3.0.2.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8960/729/PrickleMC-fabric-MC26.3-26.3.0.2.jar",
+                    "id": "8960729",
+                    "parent_id": "1023259",
+                    "hashes": {
+                        "sha1": "30321451a787179cd9df0c01373cc5cb8c4fe2e1",
+                        "md5": "0e77d6d360d8261fe3117ccc47ba076f"
+                    },
+                    "required_dependencies": [],
+                    "size": 85386,
+                    "date_published": "2026-09-24T01:50:18.693Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "PrickleMC-fabric-MC26.3-26.3.0.2.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/aaRl8GiW/versions/aPdekuq6/PrickleMC-fabric-MC26.3-26.3.0.2.jar",
+                    "id": "aPdekuq6",
+                    "parent_id": "aaRl8GiW",
+                    "hashes": {
+                        "sha512": "8ac58d09d441e6c88c39b3e1f069ae674959c991389e35b27fa1f3e3a18ea1424d095697751e5618dd296b4eb120fe622ada7cd2214fd6bcfb2cafe398f9bffb",
+                        "sha1": "30321451a787179cd9df0c01373cc5cb8c4fe2e1"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 85386,
+                    "date_published": "2026-09-24T01:50:25.260713Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "j43spJkqXGv3RxLw",
             "pakku_links": [
                 "vES5hVOgbK8cO8Ez"
@@ -2113,6 +2388,76 @@
                     "required_dependencies": [],
                     "size": 254973,
                     "date_published": "2026-06-18T08:29:11.280Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "WRLlP52YMIUSHr3E",
+            "pakku_links": [
+                "bvyajUJSprSLeknq"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "xaeros-minimap",
+                "modrinth": "xaeros-minimap"
+            },
+            "name": {
+                "curseforge": "Xaero's Minimap",
+                "modrinth": "Xaero's Minimap"
+            },
+            "id": {
+                "curseforge": "263420",
+                "modrinth": "1bokaNcj"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "xaerominimap-fabric-26.3-26.6.2.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9323/158/xaerominimap-fabric-26.3-26.6.2.jar",
+                    "id": "9323158",
+                    "parent_id": "263420",
+                    "hashes": {
+                        "sha1": "9b44e5718f9258ed32283a391e19a1d46464188a",
+                        "md5": "a3669f34eaca646abb6f4660179c104a"
+                    },
+                    "required_dependencies": [
+                        "306612"
+                    ],
+                    "size": 2233189,
+                    "date_published": "2026-10-25T14:59:00.637Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "xaerominimap-fabric-26.3-26.6.2.jar",
+                    "mc_versions": [
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "quilt"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/MfxfgXaO/xaerominimap-fabric-26.3-26.6.2.jar",
+                    "id": "MfxfgXaO",
+                    "parent_id": "1bokaNcj",
+                    "hashes": {
+                        "sha512": "edf57b80cfe0e0fe229728a6babc3b25c364c07a0406bcdb3a21f73fc225b98954c68ff456c7b1af3182c48512f29d47238ddc501dbfd5eaca0a4609fddcc280",
+                        "sha1": "9b44e5718f9258ed32283a391e19a1d46464188a"
+                    },
+                    "required_dependencies": [
+                        "P7dR8mSH"
+                    ],
+                    "size": 2233189,
+                    "date_published": "2026-10-25T15:15:45.680811Z"
                 }
             ]
         },
