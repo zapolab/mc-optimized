@@ -1,5 +1,5 @@
 {
-    "name": "mc-optimized",
+    "name": "mc-optimized-base",
     "version": "0.0.5",
     "overrides": [
         "config"
