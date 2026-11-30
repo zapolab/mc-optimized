@@ -2,7 +2,8 @@
     "name": "mc-optimized-extra",
     "version": "0.0.1",
     "overrides": [
-        "config"
+        "config",
+        "icon.png"
     ],
     "projects": {
         "configmanager": {

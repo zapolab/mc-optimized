@@ -1,8 +1,9 @@
 {
-    "name": "mc-optimized-base",
+    "name": "mc-optimized-core",
     "version": "0.0.5",
     "overrides": [
-        "config"
+        "config",
+        "icon.png"
     ],
     "projects": {
         "configmanager": {
