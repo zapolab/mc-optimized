@@ -14,3 +14,7 @@ improvements.
 | --- | --- |
 | `core` | The core optimized client pack. |
 | `extra` | Based on core plus some QOL mods |
+
+## Availability
+
+The `extra` profile is available as "Optimized Extra (Fabric)" on [Curseforge](https://www.curseforge.com/minecraft/modpacks/optimized-extra-fabric).
